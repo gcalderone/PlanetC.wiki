@@ -1,0 +1,1 @@
+The **PlanetC** features can be configured by modifying the main Stellarium `config.ini` file.
