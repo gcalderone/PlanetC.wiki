@@ -7,7 +7,7 @@ In order to compile **PlanetC** you should follow the usual procedures to compil
 
 **PlanetC** has no additional dependencies: once you are able to compile our modified Stellarium code you are ready to start.
 
-The first time you start our modified Stellarium version you should enable the **PlanetC** plugin by using the *Configuration* window (F2) -> *Plugin* -> *PlanetC* -> tick the *Enable at startup* checkbox.  Then close Stellarium and restart it, you should see the **PlanetC** icon (PC) in the plugin section of the toolbar:
+The first time you start our modified Stellarium version you should enable the **PlanetC** plugin by using the *Configuration* window (F2) -> *Plugin* -> *PlanetC* -> tick the *Enable at startup* checkbox.  Then close Stellarium and restart it, you should see the **PlanetC** icon ![](icon-PC.png "PC") in the plugin section of the toolbar:
 
 ![](icon.png "The **PlanetC** icon (PC) in the plugin section of the Stellarium toolbar")
 
