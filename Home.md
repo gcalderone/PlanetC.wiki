@@ -6,4 +6,4 @@ The development of the **PlanetC** interface required a few teaks in the origina
 
 **PlanetC** has been developed in close collaboration with [Star Freedom](http://www.starfreedom.it/), a non-profit association involved in science lecturing and astronomy activities in several schools of south Italy.  The Star freedom  operators successfully employed **PlanetC** as main planetarium software in many hundreds shows performed within their travelling planetarium.
 
-**PlanetC** is free software: you can redistribute it and/or modify it under the terms of the GPL (see the LICENSE file for more details).  Contributions are welcome! Feel free to drop an [email](giorgio.calderone@gmail.com) if you found a bug or would like to participate in developing.
+**PlanetC** is free software: you can redistribute it and/or modify it under the terms of the GPL (see the LICENSE file for more details).  Contributions are welcome! Feel free to drop an [email](mailto:giorgio.calderone@gmail.com) if you found a bug or would like to participate in developing.
