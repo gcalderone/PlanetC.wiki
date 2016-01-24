@@ -14,6 +14,6 @@ The first time you start our modified Stellarium version you should enable the *
 Click on this icon to open the [**PlanetC** interface](https://github.com/gcalderone/PlanetC/wiki/The-PlanetC-window).
 
 
-**PlanetC** is supposed to be used with two output screens: one for the **PlanetC** window and  one for the main Stellarium window.  In a typical planetarium system the secondary screen would be the dome projector, but it can also be a simple projector to show the Stellarium simulation on projected on a white wall.
+**PlanetC** is supposed to be used with two output screens: one for the **PlanetC** window and  one for the main Stellarium window.  In a typical planetarium system the secondary screen would be the dome projector, but it can also be a device to show the Stellarium simulation projected on a white wall.
 
-If only one screen is available you may either shrink the size of both the Stellarium and **PlanetC** windows to show them side by side, or maximize the **PlanetC** window and watch the Stellarium simulation in the central "Live" view.  In this case we suggest to inrease the refresh rate in the **PlanetC** configuration window.
+If only one screen is available you may either shrink the size of both the Stellarium and **PlanetC** windows to show them side by side, or maximize the **PlanetC** window and watch the Stellarium simulation in the central "Live" view.  In this case we suggest to increase the refresh rate in the **PlanetC** configuration window.
