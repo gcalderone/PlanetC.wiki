@@ -1,0 +1,1 @@
+The "User folder" is a folder on the host system containing the scripts, movies and images to be shown in Stellarium. 
