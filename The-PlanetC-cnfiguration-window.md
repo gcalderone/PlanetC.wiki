@@ -1,0 +1,1 @@
+The **PlanetC** configuration window is shown below:
