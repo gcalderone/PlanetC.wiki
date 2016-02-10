@@ -1,3 +1,15 @@
+` ____________________________________________________
+|   ___           O . . + . . . . .           ____  |
+|  |   |                                     |      |
+|  |   |                       ____  _____   |      |
+|  |___|  |      /^\   |\  |  |        |     |      |
+|  |      |     |   |  | \ |  |__      |     |      |
+|  |      |     |___|  |  \|  |        |     |      |
+|  |      |___  |   |  |   |  |____    |     |____  |
+|                                                   |
+|     A powerful user interface for Stellarium      |
+|___________________________________________________|`
+
 Welcome to the **PlanetC** wiki!
 
 ** WORK IN PROGRESS: THE PlanetC REPOSITORY IS UNDER CONSTRUCTION **
