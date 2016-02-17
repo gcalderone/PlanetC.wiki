@@ -1,6 +1,6 @@
-Welcome to the **PlanetC** wiki!
-
 [[logo.png]]
+
+Welcome to the **PlanetC** wiki!
 
 ** WORK IN PROGRESS: THE PlanetC REPOSITORY IS UNDER CONSTRUCTION **
 
