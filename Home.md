@@ -1,4 +1,4 @@
-[[logo.png]]
+[[planetc-logo.png]]
 
 Welcome to the **PlanetC** wiki!
 
