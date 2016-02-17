@@ -1,4 +1,4 @@
-**PlanetC** is designed as a simple plugin for Stellarium. However, it can not be used on the official Stellarium release since it requires a [few tweaks](Modifications) in the original code, therefore the **PlanetC** package contains both the Stellarium modified code and our plugin code.
+**PlanetC** is designed as an independent Stellarium plugin, however it requires a few tweaks in the original  code to work properly.  Hence we provide both the Stellarium modified code and the plugin code in a single package.
 
 In order to compile **PlanetC** you should follow the usual procedures to compile Stellarium:
 
@@ -7,13 +7,13 @@ In order to compile **PlanetC** you should follow the usual procedures to compil
 
 **PlanetC** has no additional dependencies: once you are able to compile our modified Stellarium code you are ready to start.
 
-The first time you start our modified Stellarium version you should enable the **PlanetC** plugin by using the *Configuration* window (F2) -> *Plugin* -> *PlanetC* -> tick the *Enable at startup* checkbox.  Then close Stellarium and restart it, you should see the **PlanetC** icon ![](icon-PC.png "PC") in the plugin section of the toolbar:
+Once you start our modified Stellarium version you should see the **PlanetC** icon ![](icon-PC.png "PC") in the plugin section of the toolbar:
 
 ![](icon.png "The **PlanetC** icon (PC) in the plugin section of the Stellarium toolbar")
 
 Click on this icon to open the [**PlanetC** interface](The-PlanetC-window).
 
 
-**PlanetC** is supposed to be used with two output screens: one for the **PlanetC** window and  one for the main Stellarium window.  The secondary screen may either be a screen projector or a dome projector (e.g. in a planetarium dome).
+**PlanetC** is supposed to be used with two output screens: one for the **PlanetC** window and one for the main Stellarium window.  The secondary screen may either be a screen projector or a planetarium dome projector.
 
-If only one screen is available you may either shrink the size of both the Stellarium and **PlanetC** windows to show them side by side, or maximize the **PlanetC** window and watch the Stellarium simulation in the central "Live" view.  In this case we suggest to increase the refresh rate in the [**PlanetC** configuration window](The-PlanetC-configuration-window).
+If only one screen is available you may either shrink the size of both the Stellarium and **PlanetC** windows to show them side by side, or maximize the **PlanetC** window and watch the Stellarium simulation in the central "Live" view.
