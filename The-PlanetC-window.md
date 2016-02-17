@@ -14,4 +14,4 @@ It allows to setup, configure and operate (almost) all Stellarium functionalitie
 
 - the central "live" view: to show what's going on in the main Stellarium window.
 
-![](info.png "The Object info pane)
+![](info.png "The Object info pane")
