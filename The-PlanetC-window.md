@@ -14,3 +14,8 @@ It allows to setup, configure and operate (almost) all Stellarium functionalitie
 
 - the central "live" view: to show what's going on in the main Stellarium window.
 
+![](info.png "The Object info pane")
+![](User-script.png "The user script list")
+![](User-video.png "The user video list")
+![](User-Images.png "The user image list")
+

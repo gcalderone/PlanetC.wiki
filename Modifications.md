@@ -4,7 +4,8 @@ From the point of view of the normal user the most relevant differences are:
 
 - the configration file (`config.ini`) is located in the `planetc` subdirectory;
 - the object tracking keyboard shortcut is now "Ctrl+Space" (it is simply "Space" in the original Stellarium version);
-- the objects selected through the Search window are not automatically tracked (you must press "Ctrl+Space");
+- the objects selected through the *Search* window are not automatically tracked (you must press "Ctrl+Space");
 - the constellation art may be shown in different color, according to the settings in the `config.ini` file;
+- the *equatorial mount* tracks the apparent position of the object (by taking into account the atmosphere refraction).  The original Stellarium behaviour can be restored by disabling this feature in the [**PlanetC** configuration window](The-PlanetC-configuration-window).
 
 Therefore, a typical user may switch to our modified Stellarium version without even notice the difference.
