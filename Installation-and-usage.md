@@ -1,4 +1,4 @@
-**PlanetC** is designed as an independent Stellarium plugin, however it requires a few tweaks in the original  code to work properly.  Hence we provide both the Stellarium modified code and the plugin code in a single package.
+**PlanetC** is designed as an independent Stellarium plugin.  However it requires a few tweaks in the original  code to work properly.  Hence we provide both the Stellarium modified code and the plugin code in a single package.  The plugin code actually lies in the `stellarium-x.y.z/plugins/PlanetC` subdirectory, where `x.y.z` is the Stellarium version we tweaked.
 
 In order to compile **PlanetC** you should follow the usual procedures to compile Stellarium:
 
