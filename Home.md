@@ -20,6 +20,6 @@ All **PlanetC** operations are performed in its [own window](The-PlanetC-window)
 
 **PlanetC** currently relies on a modified version of the original Stellarium code, and has the same dependencies and compilation procedure of Stellarium: once you are able to compile the original Stellarium code, you can [compile **PlanetC**](Installation-and-usage) without any additional effort.
 
-**PlanetC** has been developed in close collaboration with [Star Freedom](http://www.starfreedom.it/), a non-profit association involved in science lecturing and astronomy activities in several schools of south Italy.  The Star Freedom operators successfully employed **PlanetC** as main control software in many hundreds shows performed within their travelling planetarium.
+**PlanetC** has been developed by the [Star Freedom association](http://www.starfreedom.it/), a non-profit association involved in science lecturing and astronomy activities in south Italy.  The Star Freedom operators successfully employed **PlanetC** as main control software in many hundreds shows performed within their planetarium.
 
 **PlanetC** is free software: you can redistribute it and/or modify it under the terms of the GPL (see the LICENSE file for more details).
