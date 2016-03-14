@@ -18,4 +18,4 @@ Click on this icon to open the [**PlanetC** interface](The-PlanetC-window).
 
 If only one screen is available you may either shrink the size of both the Stellarium and **PlanetC** windows to show them side by side, or maximize the **PlanetC** window and watch the Stellarium simulation in the central "Live" view.
 
-The **PlanetC** user interface has been extensively tested using only the English language.  Translations in Other languages are currently incomplete, but will be fixed in future releases.
+The **PlanetC** user interface has been extensively tested using only the English language.  Translations in other languages are currently incomplete, but will be fixed in future releases.
