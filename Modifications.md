@@ -1,4 +1,4 @@
-The Stellarium modified code deployed with **PlanetC** is very similar to the original one.  We tried to kept the modifications to the original Stellarium code as small as possible, in order to closely follow each Stellarium release.  Actually about 30 lines of code in the original Stellarium code have benn changed to about 200 lines of code in our version.  Given the small amount of modifications we are able to deploy a new **PlanetC** version within a few hours after each Stellarium release.
+The Stellarium modified code deployed with **PlanetC** is very similar to the original one.  We tried to kept the modifications to the original Stellarium code as small as possible, in order to closely follow each Stellarium release.  Actually about 30 lines of code in the original Stellarium code have been changed to about 200 lines of code in our version.  Given the small amount of modifications we are able to deploy a new **PlanetC** version within a few hours after each Stellarium release.
 
 From the point of view of the normal user the most relevant differences are:
 
