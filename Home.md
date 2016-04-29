@@ -2,6 +2,8 @@
 
 Planetarium Control, or **PlanetC** for short, allows easy control of (almost) all [Stellarium](http://stellarium.org/) functionalities through a powerful and intuitive graphical user interface.  Its main purpose is to help lecturers and operators to show astronomical phenomena using the Stellarium simulation software, using either a screen projector or a planetarium dome.
 
+The windows installer can be found [here](https://github.com/gcalderone/PlanetC/releases).
+
 **PlanetC** main features are:
 
 - an easy-to-use graphical user interface shown on a separate window with respect to the main Stellarium window;
