@@ -3,7 +3,7 @@ The "User folder" is a folder on the host system containing the main configurati
 - `C:\Users\UserName\AppData\Roaming\Stellarium\planetc` on windows;
 - `~/.stellarium/planetc` on GNU/Linux;
 
-Note that our modified version of Stellarium stores its configuration file (`config.ini`) within the **PlanetC** user folder, instead of the usual Stellarium location, in order to avoid to overwrite previously saved confiurations.
+Note that our modified version of Stellarium stores its configuration file (`config.ini`) within the **PlanetC** user folder, instead of the usual Stellarium location, in order to avoid to overwrite previously saved configurations.
 
 The scripts should be stored in the `scripts` subdirectory of the **PlanetC** user folder, the movides in the `video` subdirectory and the images in the `images` one.  These folders are automatically created the first time you start the **PlanetC** interface.  All such directories can have nested subdirectories to allow a better organizazion of the files.
 
